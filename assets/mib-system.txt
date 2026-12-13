@@ -1,0 +1,385 @@
+# MG-SOFT MIB Dump | RFC1213-MIB | 2026-12-13 10:05:43 +08:00
+# 工作目录 C:\Program Files (x86)\MG-SOFT\MIB Browser\Bin
+# 下列内容为本机已编译 MIB 的静态定义，当前实例值另见 SNMP 抓包。
+
+.\MibDump.exe -f -wRFC1213-MIB
+
+MIBDUMP Utility, Version 3.00 Build 370
+Copyright (C) 1996-2005  MG-SOFT Corporation. All rights reserved.
+
+Loading module:
+
+1: RFC1213-MIB ... OK --- 206 nodes. 
+Total load time: 0 ms.
+
+MIB Tree:
+
+1 - 1 --- iso
+2 - 1.3 --- org
+3 - 1.3.6 --- dod
+4 - 1.3.6.1 --- internet
+5 - 1.3.6.1.2 --- mgmt
+6 - 1.3.6.1.2.1 --- mib-2
+7 - 1.3.6.1.2.1.1 --- system
+8 - 1.3.6.1.2.1.1.1 --- sysDescr (DisplayString)
+9 - 1.3.6.1.2.1.1.2 --- sysObjectID (OBJECT IDENTIFIER)
+10 - 1.3.6.1.2.1.1.3 --- sysUpTime (TimeTicks)
+11 - 1.3.6.1.2.1.1.4 --- sysContact (DisplayString)
+12 - 1.3.6.1.2.1.1.5 --- sysName (DisplayString)
+13 - 1.3.6.1.2.1.1.6 --- sysLocation (DisplayString)
+14 - 1.3.6.1.2.1.1.7 --- sysServices (INTEGER)
+15 - 1.3.6.1.2.1.2 --- interfaces
+16 - 1.3.6.1.2.1.2.1 --- ifNumber (INTEGER)
+[树输出仅保留开头至第 16 个节点 ifNumber，后续节点省略。进程退出码 1，标准错误为空。]
+
+.\MibDump.exe -wRFC1213-MIB sysName sysDescr sysObjectID sysUpTime sysContact sysLocation sysServices ifNumber
+
+MIBDUMP Utility, Version 3.00 Build 370
+Copyright (C) 1996-2005  MG-SOFT Corporation. All rights reserved.
+
+Loading module:
+
+1: RFC1213-MIB ... OK --- 206 nodes. 
+Total load time: 0 ms.
+
+Node info for sysName:
+
+  Name: sysName
+  OID: 1.3.6.1.2.1.1.5
+  Full path: iso(1).org(3).dod(6).internet(1).mgmt(2).mib-2(1).system(1).sysName(5)
+  Module: RFC1213-MIB
+  Parent: system
+  Prev sibling: sysContact
+  Next sibling: sysLocation
+  Child: <Not available>
+  Type: OBJECT-TYPE
+  Numerical syntax: SNMP_SYNTAX_OCTETS
+  Base syntax: OCTET STRING
+  Composed syntax: DisplayString
+  Status: mandatory
+  Max-access: read-write
+  Size list: 
+      1: 0..255
+  Value list: <Not available>
+  Sequences: <Not available>
+  Indexes: <Not available>
+  Augments: <Not available>
+  Default values: <Not available>
+  Objects: <Not available>
+  Notifications: <Not available>
+  Mc Modules: <Not available>
+  Ac Modules: <Not available>
+  Organization: <Not available>
+  Last updated: <Not available>
+  Contact info: <Not available>
+  Product release: <Not available>
+  Units: <Not available>
+  Reference: <Not available>
+  Revisions: <Not available>
+  Description: An administratively-assigned name for this
+                      managed node.  By convention, this is the node's
+                      fully-qualified domain name.
+  Comment: <Not available>
+
+Node info for sysDescr:
+
+  Name: sysDescr
+  OID: 1.3.6.1.2.1.1.1
+  Full path: iso(1).org(3).dod(6).internet(1).mgmt(2).mib-2(1).system(1).sysDescr(1)
+  Module: RFC1213-MIB
+  Parent: system
+  Prev sibling: <Not available>
+  Next sibling: sysObjectID
+  Child: <Not available>
+  Type: OBJECT-TYPE
+  Numerical syntax: SNMP_SYNTAX_OCTETS
+  Base syntax: OCTET STRING
+  Composed syntax: DisplayString
+  Status: mandatory
+  Max-access: read-only
+  Size list: 
+      1: 0..255
+  Value list: <Not available>
+  Sequences: <Not available>
+  Indexes: <Not available>
+  Augments: <Not available>
+  Default values: <Not available>
+  Objects: <Not available>
+  Notifications: <Not available>
+  Mc Modules: <Not available>
+  Ac Modules: <Not available>
+  Organization: <Not available>
+  Last updated: <Not available>
+  Contact info: <Not available>
+  Product release: <Not available>
+  Units: <Not available>
+  Reference: <Not available>
+  Revisions: <Not available>
+  Description: A textual description of the entity.  This value
+                      should include the full name and version
+                      identification of the system's hardware type,
+                      software operating-system, and networking
+                      software.  It is mandatory that this only contain
+                      printable ASCII characters.
+  Comment: <Not available>
+
+Node info for sysObjectID:
+
+  Name: sysObjectID
+  OID: 1.3.6.1.2.1.1.2
+  Full path: iso(1).org(3).dod(6).internet(1).mgmt(2).mib-2(1).system(1).sysObjectID(2)
+  Module: RFC1213-MIB
+  Parent: system
+  Prev sibling: sysDescr
+  Next sibling: sysUpTime
+  Child: <Not available>
+  Type: OBJECT-TYPE
+  Numerical syntax: SNMP_SYNTAX_OID
+  Base syntax: OBJECT IDENTIFIER
+  Composed syntax: OBJECT IDENTIFIER
+  Status: mandatory
+  Max-access: read-only
+  Size list: <Not available>
+  Value list: <Not available>
+  Sequences: <Not available>
+  Indexes: <Not available>
+  Augments: <Not available>
+  Default values: <Not available>
+  Objects: <Not available>
+  Notifications: <Not available>
+  Mc Modules: <Not available>
+  Ac Modules: <Not available>
+  Organization: <Not available>
+  Last updated: <Not available>
+  Contact info: <Not available>
+  Product release: <Not available>
+  Units: <Not available>
+  Reference: <Not available>
+  Revisions: <Not available>
+  Description: The vendor's authoritative identification of the
+                      network management subsystem contained in the
+                      entity.  This value is allocated within the SMI
+                      enterprises subtree (1.3.6.1.4.1) and provides an
+                      easy and unambiguous means for determining `what
+                      kind of box' is being managed.  For example, if
+                      vendor `Flintstones, Inc.' was assigned the
+                      subtree 1.3.6.1.4.1.4242, it could assign the
+                      identifier 1.3.6.1.4.1.4242.1.1 to its `Fred
+                      Router'.
+  Comment: <Not available>
+
+Node info for sysUpTime:
+
+  Name: sysUpTime
+  OID: 1.3.6.1.2.1.1.3
+  Full path: iso(1).org(3).dod(6).internet(1).mgmt(2).mib-2(1).system(1).sysUpTime(3)
+  Module: RFC1213-MIB
+  Parent: system
+  Prev sibling: sysObjectID
+  Next sibling: sysContact
+  Child: <Not available>
+  Type: OBJECT-TYPE
+  Numerical syntax: SNMP_SYNTAX_TIMETICKS
+  Base syntax: TimeTicks
+  Composed syntax: TimeTicks
+  Status: mandatory
+  Max-access: read-only
+  Size list: <Not available>
+  Value list: <Not available>
+  Sequences: <Not available>
+  Indexes: <Not available>
+  Augments: <Not available>
+  Default values: <Not available>
+  Objects: <Not available>
+  Notifications: <Not available>
+  Mc Modules: <Not available>
+  Ac Modules: <Not available>
+  Organization: <Not available>
+  Last updated: <Not available>
+  Contact info: <Not available>
+  Product release: <Not available>
+  Units: <Not available>
+  Reference: <Not available>
+  Revisions: <Not available>
+  Description: The time (in hundredths of a second) since the
+                      network management portion of the system was last
+                      re-initialized.
+  Comment: <Not available>
+
+Node info for sysContact:
+
+  Name: sysContact
+  OID: 1.3.6.1.2.1.1.4
+  Full path: iso(1).org(3).dod(6).internet(1).mgmt(2).mib-2(1).system(1).sysContact(4)
+  Module: RFC1213-MIB
+  Parent: system
+  Prev sibling: sysUpTime
+  Next sibling: sysName
+  Child: <Not available>
+  Type: OBJECT-TYPE
+  Numerical syntax: SNMP_SYNTAX_OCTETS
+  Base syntax: OCTET STRING
+  Composed syntax: DisplayString
+  Status: mandatory
+  Max-access: read-write
+  Size list: 
+      1: 0..255
+  Value list: <Not available>
+  Sequences: <Not available>
+  Indexes: <Not available>
+  Augments: <Not available>
+  Default values: <Not available>
+  Objects: <Not available>
+  Notifications: <Not available>
+  Mc Modules: <Not available>
+  Ac Modules: <Not available>
+  Organization: <Not available>
+  Last updated: <Not available>
+  Contact info: <Not available>
+  Product release: <Not available>
+  Units: <Not available>
+  Reference: <Not available>
+  Revisions: <Not available>
+  Description: The textual identification of the contact person
+                      for this managed node, together with information
+                      on how to contact this person.
+  Comment: <Not available>
+
+Node info for sysLocation:
+
+  Name: sysLocation
+  OID: 1.3.6.1.2.1.1.6
+  Full path: iso(1).org(3).dod(6).internet(1).mgmt(2).mib-2(1).system(1).sysLocation(6)
+  Module: RFC1213-MIB
+  Parent: system
+  Prev sibling: sysName
+  Next sibling: sysServices
+  Child: <Not available>
+  Type: OBJECT-TYPE
+  Numerical syntax: SNMP_SYNTAX_OCTETS
+  Base syntax: OCTET STRING
+  Composed syntax: DisplayString
+  Status: mandatory
+  Max-access: read-write
+  Size list: 
+      1: 0..255
+  Value list: <Not available>
+  Sequences: <Not available>
+  Indexes: <Not available>
+  Augments: <Not available>
+  Default values: <Not available>
+  Objects: <Not available>
+  Notifications: <Not available>
+  Mc Modules: <Not available>
+  Ac Modules: <Not available>
+  Organization: <Not available>
+  Last updated: <Not available>
+  Contact info: <Not available>
+  Product release: <Not available>
+  Units: <Not available>
+  Reference: <Not available>
+  Revisions: <Not available>
+  Description: The physical location of this node (e.g.,
+                      `telephone closet, 3rd floor').
+  Comment: <Not available>
+
+Node info for sysServices:
+
+  Name: sysServices
+  OID: 1.3.6.1.2.1.1.7
+  Full path: iso(1).org(3).dod(6).internet(1).mgmt(2).mib-2(1).system(1).sysServices(7)
+  Module: RFC1213-MIB
+  Parent: system
+  Prev sibling: sysLocation
+  Next sibling: <Not available>
+  Child: <Not available>
+  Type: OBJECT-TYPE
+  Numerical syntax: SNMP_SYNTAX_INT
+  Base syntax: INTEGER
+  Composed syntax: INTEGER
+  Status: mandatory
+  Max-access: read-only
+  Size list: 
+      1: 0..127
+  Value list: <Not available>
+  Sequences: <Not available>
+  Indexes: <Not available>
+  Augments: <Not available>
+  Default values: <Not available>
+  Objects: <Not available>
+  Notifications: <Not available>
+  Mc Modules: <Not available>
+  Ac Modules: <Not available>
+  Organization: <Not available>
+  Last updated: <Not available>
+  Contact info: <Not available>
+  Product release: <Not available>
+  Units: <Not available>
+  Reference: <Not available>
+  Revisions: <Not available>
+  Description: A value which indicates the set of services that
+                      this entity primarily offers.
+
+                      The value is a sum.  This sum initially takes the
+                      value zero, Then, for each layer, L, in the range
+                      1 through 7, that this node performs transactions
+                      for, 2 raised to (L - 1) is added to the sum.  For
+                      example, a node which performs primarily routing
+                      functions would have a value of 4 (2^(3-1)).  In
+                      contrast, a node which is a host offering
+                      application services would have a value of 72
+                      (2^(4-1) + 2^(7-1)).  Note that in the context of
+                      the Internet suite of protocols, values should be
+                      calculated accordingly:
+
+                           layer  functionality
+                               1  physical (e.g., repeaters)
+                               2  datalink/subnetwork (e.g., bridges)
+                               3  internet (e.g., IP gateways)
+                               4  end-to-end  (e.g., IP hosts)
+                               7  applications (e.g., mail relays)
+
+                      For systems including OSI protocols, layers 5 and
+                      6 may also be counted.
+  Comment: <Not available>
+
+Node info for ifNumber:
+
+  Name: ifNumber
+  OID: 1.3.6.1.2.1.2.1
+  Full path: iso(1).org(3).dod(6).internet(1).mgmt(2).mib-2(1).interfaces(2).ifNumber(1)
+  Module: RFC1213-MIB
+  Parent: interfaces
+  Prev sibling: <Not available>
+  Next sibling: ifTable
+  Child: <Not available>
+  Type: OBJECT-TYPE
+  Numerical syntax: SNMP_SYNTAX_INT
+  Base syntax: INTEGER
+  Composed syntax: INTEGER
+  Status: mandatory
+  Max-access: read-only
+  Size list: <Not available>
+  Value list: <Not available>
+  Sequences: <Not available>
+  Indexes: <Not available>
+  Augments: <Not available>
+  Default values: <Not available>
+  Objects: <Not available>
+  Notifications: <Not available>
+  Mc Modules: <Not available>
+  Ac Modules: <Not available>
+  Organization: <Not available>
+  Last updated: <Not available>
+  Contact info: <Not available>
+  Product release: <Not available>
+  Units: <Not available>
+  Reference: <Not available>
+  Revisions: <Not available>
+  Description: The number of network interfaces (regardless of
+                      their current state) present on this system.
+  Comment: <Not available>
+
+Finished.
+
+[上方为第二条命令的完整标准输出。进程退出码 1，标准错误为空。]

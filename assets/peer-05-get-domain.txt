@@ -1,0 +1,3 @@
+PS D:\大三上计算机\LAN\snmputil\snmputil> .\Snmputil.exe get 169.254.55.227 public .1.3.6.1.4.1.77.1.4.1.0
+Variable = .iso.org.dod.internet.private.enterprises.lanmanager.lanmgr-2.domain.domPrimaryDomain.0
+Value    = String WORKGROUP

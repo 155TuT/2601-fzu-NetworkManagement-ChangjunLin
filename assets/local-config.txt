@@ -1,0 +1,70 @@
+Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz'
+2026-12-13 09:47:09 +08:00
+
+[Environment]::MachineName
+155ASUS
+
+Get-CimInstance Win32_OperatingSystem | Select-Object Caption,Version,OSArchitecture
+Caption                            Version    OSArchitecture
+-------                            -------    --------------
+Microsoft Windows 11 家庭版 中文版 10.0.26300 64 位
+
+Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion' |
+  Select-Object DisplayVersion,CurrentBuild,UBR
+DisplayVersion CurrentBuild   UBR
+-------------- ------------   ---
+26H2           26300        10251
+
+Get-NetAdapter -InterfaceIndex 19 |
+  Select-Object ifIndex,Name,InterfaceDescription,Status,LinkSpeed
+ifIndex Name     InterfaceDescription    Status LinkSpeed
+------- ----     --------------------    ------ ---------
+     19 以太网 3 USB2.0 Ethernet Adapter Up     100 Mbps
+
+Get-NetIPAddress -InterfaceIndex 19 -AddressFamily IPv4 |
+  Select-Object IPAddress,PrefixLength,AddressState
+IPAddress      PrefixLength AddressState
+---------      ------------ ------------
+169.254.55.227           16    Preferred
+
+$packages='HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Component Based Servicing\Packages'
+Get-ItemProperty "$packages\Microsoft-Windows-SNMP-Client-Package~*~amd64~~*" |
+  Where-Object CurrentState -eq 112 | Select-Object PSChildName,CurrentState
+PSChildName                                                                    CurrentState
+-----------                                                                    ------------
+Microsoft-Windows-SNMP-Client-Package~31bf3856ad364e35~amd64~~10.0.26100.10248          112
+
+Get-Service SNMP,npcap | Select-Object Name,Status,StartType
+Name   Status StartType
+----   ------ ---------
+npcap Running    System
+SNMP  Running Automatic
+
+Get-NetUDPEndpoint -LocalPort 161 | Select-Object LocalAddress,LocalPort,OwningProcess
+LocalAddress LocalPort OwningProcess
+------------ --------- -------------
+::                 161         18176
+0.0.0.0            161         18176
+
+Get-Process -Name snmp | Select-Object ProcessName,Id
+ProcessName    Id
+-----------    --
+snmp        18176
+
+$snmp='HKLM:\SYSTEM\CurrentControlSet\Services\SNMP\Parameters'
+Get-ItemProperty "$snmp\ValidCommunities" | Select-Object public
+public
+------
+     4
+
+$snmp='HKLM:\SYSTEM\CurrentControlSet\Services\SNMP\Parameters'
+Get-ItemProperty "$snmp\PermittedManagers" | Select-Object '1','2'
+1         2
+-         -
+localhost 169.254.241.223
+
+(Get-Item "$env:ProgramFiles\Wireshark\Wireshark.exe").VersionInfo |
+  Select-Object ProductName,ProductVersion
+ProductName ProductVersion
+----------- --------------
+Wireshark   5.0.0
